@@ -1,0 +1,88 @@
+<p>CCCP is a simple interpreted programming language based on the USSR. <br></p>
+<p>Source code: <a href="https://github.com/Kuvrot/CCCP" target="_blank">https://github.com/Kuvrot/CCCP</a></p>
+<p>License:&nbsp; <a href="https://github.com/Kuvrot/CCCP/blob/main/LICENSE" target="_blank">GPL-3.0 license</a> </p>
+<pre>
+Example code: 
+This next code creates two variables (comrades) and ask for user input, if the sum of the first variable plus the user input gives 4, the program will be ended, if the sum is equal to anything else, then the program will ask for input again. </pre>
+<p><img src="https://img.itch.zone/aW1nLzEyNTEwNDUwLmpwZw==/original/TCmnpq.jpg"><br></p>
+<p>To execute a program save your code with an .cccp extension execute the program cccp.exe and a terminal will open, a path for your file will be requested, enter the path and your cccp program should run.</p>
+<p><strong>Keywords:&nbsp;</strong></p>
+<pre>
+comrade, if, gulag, alert, propaganda, manifesto, progress, censor, contribute, revolutionize, sendToGulag. 
+</pre>
+<p>These keywords are used to perform various operations and control flow in the program.</p>
+<p><br></p>
+<p><strong>Ope</strong><strong>rators:</strong></p>
+<p><strong>&nbsp;</strong> <code>=</code>, <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>. <br></p>
+<p><strong>Comments:</strong><br></p>
+<p><code> ; </code> is for commenting , when used everything that is written next to it do not executes.</p>
+<pre>
+; this is a comment and will be ignored by the interpreter
+</pre>
+<p><strong>Variables: </strong><br><code>comrade</code> is used in order to declare variable&nbsp; (of integer type)</p>
+<pre>
+comrade number
+</pre>
+<p>you can assign a value to a variable with the operator <code>=</code><br></p>
+<pre>
+number = 25
+</pre>
+<p>or you can assign a value when declaring it.<strong><br></strong></p>
+<pre>
+comrade number = 25
+</pre>
+<p><strong>Conditions:</strong></p>
+<p>if is used to introduce a conditional statement. It allows you to specify a condition that is evaluated, and if the condition is true, the code block following the <code>if</code> statement is executed. If the condition is false, the code block is skipped.</p>
+<pre>
+if [condition] [action]</pre>
+<pre>
+if ivan == 4 alert ( 4! that's the number )
+</pre>
+<p><code>gulag</code> it's used to create loops, if you want to return to a specific point you can use the keyword <code>gulag</code>. <code>sendToGulag</code> is used when we want to go back to the point we selected with the keyword <code>gulag</code>.</p>
+<p><strong>Functions:<code></code></strong><br></p>
+<p>Note: when using <code>()</code> it's important to mention that when putting content inside it don't join the '(' or the ')' , everything must be separated with the content inside. For example:&nbsp;</p>
+<pre>
+alert (Hello world!) ; this is incorrect
+alert (Hello world! ) ; this is incorrect
+alert ( hello world! ) ; this is correct</pre>
+<p>As you see, every single character or keyword must be separated by space.<br></p>
+<p><code> alert () or propaganda () are for printing messages on the screen.</code></p>
+<pre>
+alert ( hello world! )</pre>
+<p><code>manifesto () is for printing a number or a variable.</code></p>
+<pre>
+manifesto ( 25 )
+manifesto ( number )</pre>
+<p><code>progress</code>is for creating a new line in the screen<br></p>
+<p><code>censor</code> clears the screen</p>
+<p><code>contribute ()</code> allows the user to assign a value to a variable<br></p>
+<pre>
+alert ( enter a number ) 
+progress ; the keyword progress is used to create a new line 
+comrade number
+contribute ( number ) progress
+alert ( the number you entered is: ) manifesto ( number ) progress</pre>
+<p>Looping:</p>
+<p><code>gulag</code> is used as a keyword to set the line or instruction where the program will loop back to after executing a certain block of code. It can be interpreted as a keyword designed for the purpose of controlling the flow of the program.<br></p>
+<p>when the command <code>sendToGulag</code> is called, it represents a condition or event that triggers the loop. Once the program encounters the <code>sendToGulag</code> command, it will jump back to the line specified by the <code>gulag</code> command, allowing the code within that block to be executed again. This creates a loop or repetitive execution of the code enclosed between the <code>gulag</code> and <code>sendToGulag</code> commands. <br></p>
+<p>Operators</p>
+<p>The operator<code>= </code>is an assignment operator. It is used to assign a value to a variable or a data structure. When the "=" operator is used, the value on the right-hand side of the operator is assigned to the variable or data structure on the left-hand side.</p>
+<pre>
+number = 12
+variable1 = variable2
+</pre>
+<p>The operator<code>+= </code>is an addition assignment operator. It is a compound assignment operator that combines addition and assignment in a single step. It is used to add a value to an existing variable and update the variable with the result.</p>
+<pre>
+comrade num = 10
+num += 10
+manifesto ( x )</pre>
+<p>The output will be :</p>
+<pre>
+20
+</pre>
+<p>In the case of the rest of operators <code>-=</code>, <code>*=</code>, <code>/= , %=</code><br></p>
+<p>Work just like the "+=" operator, these compound assignment operators provide a concise way to perform the arithmetic operation and assignment in a single step.</p>
+<p>in the case of <code>-=</code> it's for substraction</p>
+<p>in the case of <code>*=</code> it's for multiplication<br></p>
+<p>in the case of <code>/= </code> it's for division</p>
+<p>in the case of <code>%=</code> calculates the modulus of a variable with a value and assigns the remainder back to the variable.<br></p>
